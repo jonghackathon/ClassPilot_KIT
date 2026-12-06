@@ -33,7 +33,6 @@ ClassPilot은 학원 운영(관리자·강사·학생) 업무를 한 번에 처�
 
 ```text
 ClassPilot
-├─ academy_backup/               # 이전 버전 자산(백업/참고용)
 ├─ claude/                       # 문서·운영·워크플로우 중앙 저장소
 ├─ prisma/                       # Prisma 스키마, 마이그레이션, 시드
 ├─ public/                       # 정적 리소스
@@ -168,8 +167,3 @@ npm run start
 - `src/app/(auth)`, `src/middleware.ts`에서 인증 흐름 확인
 - 구현 진행은 `claude/done/09_구현_로드맵/step별_구현/구현_진행_로그.md` 중심으로 관리
 
----
-
-## 비고
-
-`academy_backup/`는 과거 산출물/비교 리소스로 유지되고 있으며, 현재 운영은 `src/`와 `claude/`에 맞춰 정리합니다.
